@@ -1,0 +1,24 @@
+department,course_code,course_name,classroom,day,start_time,end_time
+Computer Science,CS101,Intro to Programming,CL101,Monday,09:00,11:00
+Computer Science,CS101,Intro to Programming,CL101,Wednesday,09:00,11:00
+Computer Science,MA101,Calculus I,LH201,Tuesday,10:00,11:30
+Computer Science,MA101,Calculus I,LH201,Thursday,10:00,11:30
+Computer Science,PH101,Physics for CS,LH202,Monday,14:00,15:00
+Computer Science,PH101,Physics for CS,LH202,Wednesday,14:00,15:00
+Computer Science,PH101,Physics for CS,LH202,Friday,14:00,15:00
+Computer Science,CS201,Data Structures,CL102,Tuesday,14:00,16:00
+Computer Science,CS201,Data Structures,CL102,Thursday,14:00,16:00
+Computer Science,CS202,Database Systems,CL101,Monday,11:00,13:00
+Computer Science,CS202,Database Systems,CL101,Friday,11:00,13:00
+Business Admin,BBA101,Principles of Management,LH301,Monday,09:00,10:00
+Business Admin,BBA101,Principles of Management,LH301,Wednesday,09:00,10:00
+Business Admin,BBA101,Principles of Management,LH301,Friday,09:00,10:00
+Business Admin,BBA102,Business Economics,LH301,Tuesday,09:00,10:30
+Business Admin,BBA102,Business Economics,LH301,Thursday,09:00,10:30
+Business Admin,BBA201,Marketing Management,SR401,Tuesday,13:00,14:30
+Business Admin,BBA201,Marketing Management,SR401,Thursday,13:00,14:30
+English Literature,ENG101,Intro to Literature,SR402,Monday,10:00,11:30
+English Literature,ENG101,Intro to Literature,SR402,Wednesday,10:00,11:30
+English Literature,ENG102,Academic Writing,SR402,Friday,10:00,12:00
+English Literature,ENG201,Shakespearean Drama,LH202,Tuesday,11:00,12:30
+English Literature,ENG201,Shakespearean Drama,LH202,Thursday,11:00,12:30

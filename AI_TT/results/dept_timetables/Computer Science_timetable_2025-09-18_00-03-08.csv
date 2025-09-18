@@ -1,0 +1,12 @@
+Day,Start,End,Classroom,CourseCode,CourseName,Faculty
+Monday,09:00,11:00,CL101,CS101,Intro to Programming,
+Wednesday,09:00,11:00,CL101,CS101,Intro to Programming,
+Tuesday,10:00,11:30,LH201,MA101,Calculus I,
+Thursday,10:00,11:30,LH201,MA101,Calculus I,
+Monday,14:00,15:00,LH202,PH101,Physics for CS,
+Wednesday,14:00,15:00,LH202,PH101,Physics for CS,
+Friday,14:00,15:00,LH202,PH101,Physics for CS,
+Tuesday,14:00,16:00,CL102,CS201,Data Structures,
+Thursday,14:00,16:00,CL102,CS201,Data Structures,
+Monday,11:00,13:00,CL101,CS202,Database Systems,
+Friday,11:00,13:00,CL101,CS202,Database Systems,

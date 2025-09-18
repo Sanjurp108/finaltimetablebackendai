@@ -1,0 +1,21 @@
+FacultyID,FirstName,LastName,Department,CourseCode,CourseName,ClassroomNumber,DayOfWeek,StartTime,EndTime,IsAvailable
+F101,Aarav,Sharma,Computer Science,CS101,Introduction to Programming,A-101,Monday,09:00,10:30,No
+F102,Priya,Patel,Computer Science,CS202,Data Structures,A-102,Monday,10:30,12:00,No
+F103,Rohan,Singh,Electrical Engineering,EE250,Circuit Theory,B-205,Monday,09:00,10:30,Yes
+F104,Sneha,Gupta,Mechanical Engineering,ME301,Thermodynamics,C-301,Monday,11:00,12:30,No
+F101,Aarav,Sharma,Computer Science,CS101,Introduction to Programming,A-101,Wednesday,09:00,10:30,No
+F102,Priya,Patel,Computer Science,CS310,Algorithms,LAB-1,Tuesday,14:00,16:00,No
+F105,Aditi,Verma,Physics,PHY101,Classical Mechanics,D-110,Tuesday,10:00,11:30,No
+F106,Vikram,Kumar,Physics,PHY210,Quantum Mechanics,D-112,Friday,13:00,14:30,Yes
+F103,Rohan,Singh,Electrical Engineering,EE250,Circuit Theory,B-205,Wednesday,09:00,10:30,No
+F107,Anjali,Joshi,Chemistry,CH105,Organic Chemistry,E-G01,Thursday,11:30,13:00,No
+F104,Sneha,Gupta,Mechanical Engineering,ME411,Fluid Dynamics,C-303,Tuesday,09:30,11:00,No
+F108,Sanjay,Mehta,Mathematics,MA201,Linear Algebra,F-201,Friday,10:00,11:30,No
+F105,Aditi,Verma,Physics,PHY101,Classical Mechanics,D-110,Thursday,10:00,11:30,No
+F109,Kavita,Reddy,Civil Engineering,CE303,Structural Analysis,G-105,Monday,14:00,15:30,Yes
+F110,Deepak,Nair,Computer Science,CS450,Artificial Intelligence,A-102,Tuesday,11:00,12:30,No
+F107,Anjali,Joshi,Chemistry,CH105L,Organic Chemistry Lab,LAB-3,Friday,14:00,17:00,No
+F108,Sanjay,Mehta,Mathematics,MA202,Differential Equations,F-202,Wednesday,13:00,14:30,No
+F102,Priya,Patel,Computer Science,CS202,Data Structures,A-102,Wednesday,10:30,12:00,No
+F110,Deepak,Nair,Computer Science,CS450,Artificial Intelligence,A-102,Thursday,11:00,12:30,No
+F101,Aarav,Sharma,Computer Science,CS210,Database Systems,LAB-2,Tuesday,15:00,17:00,Yes
